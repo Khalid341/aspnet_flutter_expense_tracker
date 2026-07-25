@@ -1,0 +1,35 @@
+@ExpenseTracker.Api_HostAddress = http://localhost:5001
+
+GET {{ExpenseTracker.Api_HostAddress}}/api/categories
+Accept: application/json
+
+###
+
+GET {{ExpenseTracker.Api_HostAddress}}/api/expenses
+Accept: application/json
+
+###
+
+GET {{ExpenseTracker.Api_HostAddress}}/api/expenses?categoryId=1
+Accept: application/json
+
+###
+
+GET {{ExpenseTracker.Api_HostAddress}}/api/summary
+Accept: application/json
+
+###
+
+POST {{ExpenseTracker.Api_HostAddress}}/api/expenses
+Content-Type: application/json
+
+{
+  "id": 0,
+  "title": "Test expense",
+  "amount": 12.50,
+  "date": "2026-07-25T00:00:00",
+  "note": null,
+  "categoryId": 1
+}
+
+###

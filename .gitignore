@@ -1,0 +1,27 @@
+# --- .NET ---
+bin/
+obj/
+.vs/
+*.user
+*.suo
+
+# --- SQLite database files ---
+*.db
+*.db-shm
+*.db-wal
+
+# --- Flutter / Dart ---
+.dart_tool/
+build/
+.packages
+.flutter-plugins
+.flutter-plugins-dependencies
+
+# --- IDEs / editors ---
+.vscode/
+.idea/
+*.iml
+
+# --- OS ---
+Thumbs.db
+.DS_Store
